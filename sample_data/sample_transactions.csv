@@ -1,0 +1,260 @@
+date,amount,type,category,description
+2026-07-01,65000.0,income,Salary,Monthly salary
+2026-07-01,591.0,expense,Groceries,Blinkit groceries
+2026-07-02,1200.0,expense,Subscriptions,Gym membership
+2026-07-02,488.0,expense,Food & Dining,Zomato lunch
+2026-07-03,18000.0,expense,Rent,House rent
+2026-07-03,432.0,expense,Food & Dining,Cafe coffee
+2026-07-04,197.0,expense,Food & Dining,Dominos pizza
+2026-07-04,333.0,expense,Food & Dining,Cafe coffee
+2026-07-04,648.0,expense,Food & Dining,Dominos pizza
+2026-07-05,649.0,expense,Subscriptions,Netflix subscription
+2026-07-05,609.0,expense,Groceries,BigBasket order
+2026-07-05,499.0,expense,Education,Udemy course
+2026-07-06,119.0,expense,Subscriptions,Spotify premium
+2026-07-06,459.0,expense,Transport,Metro card recharge
+2026-07-07,640.0,expense,Food & Dining,Cafe coffee
+2026-07-07,510.0,expense,Food & Dining,Swiggy dinner
+2026-07-07,353.0,expense,Transport,Uber ride
+2026-07-08,1434.0,expense,Groceries,BigBasket order
+2026-07-08,1319.0,expense,Groceries,DMart monthly stock
+2026-07-09,901.0,expense,Groceries,Blinkit groceries
+2026-07-09,544.0,expense,Transport,Metro card recharge
+2026-07-09,771.0,expense,Shopping,Myntra clothes
+2026-07-09,442.0,expense,Entertainment,BookMyShow event
+2026-07-10,1525.0,expense,Bills & Utilities,Electricity bill
+2026-07-11,292.0,expense,Food & Dining,Zomato lunch
+2026-07-12,999.0,expense,Bills & Utilities,Jio Fiber broadband
+2026-07-15,399.0,expense,Bills & Utilities,Airtel mobile recharge
+2026-07-15,468.0,expense,Transport,Metro card recharge
+2026-07-18,807.0,expense,Groceries,Vegetables and fruits
+2026-07-19,1264.0,expense,Groceries,BigBasket order
+2026-07-19,608.0,expense,Health,Medicines
+2026-07-20,285.0,expense,Food & Dining,Swiggy dinner
+2026-07-20,255.0,expense,Transport,Rapido bike
+2026-07-21,304.0,expense,Transport,Metro card recharge
+2026-07-21,811.0,expense,Entertainment,Steam game
+2026-07-21,769.0,expense,Entertainment,BookMyShow event
+2026-07-23,622.0,expense,Entertainment,BookMyShow event
+2026-07-24,385.0,expense,Food & Dining,Biryani house
+2026-07-24,330.0,expense,Transport,Ola cab
+2026-07-24,798.0,expense,Health,Medicines
+2026-07-25,298.0,expense,Food & Dining,Swiggy dinner
+2026-07-26,413.0,expense,Groceries,Blinkit groceries
+2026-07-26,1792.0,expense,Shopping,Decathlon shoes
+2026-07-27,471.0,expense,Food & Dining,Biryani house
+2026-07-27,137.0,expense,Transport,Ola cab
+2026-07-28,335.0,expense,Food & Dining,Biryani house
+2026-07-28,183.0,expense,Transport,Petrol
+2026-08-01,65000.0,income,Salary,Monthly salary
+2026-08-01,456.0,expense,Food & Dining,Cafe coffee
+2026-08-01,790.0,expense,Shopping,Amazon order
+2026-08-02,1200.0,expense,Subscriptions,Gym membership
+2026-08-03,18000.0,expense,Rent,House rent
+2026-08-03,167.0,expense,Transport,Petrol
+2026-08-03,826.0,expense,Entertainment,BookMyShow event
+2026-08-04,300.0,expense,Food & Dining,Dominos pizza
+2026-08-04,499.0,expense,Education,Udemy course
+2026-08-05,649.0,expense,Subscriptions,Netflix subscription
+2026-08-05,1685.0,expense,Groceries,Blinkit groceries
+2026-08-06,119.0,expense,Subscriptions,Spotify premium
+2026-08-06,382.0,expense,Food & Dining,Swiggy dinner
+2026-08-06,351.0,expense,Transport,Rapido bike
+2026-08-08,179.0,expense,Food & Dining,Zomato lunch
+2026-08-08,310.0,expense,Transport,Uber ride
+2026-08-08,776.0,expense,Shopping,Amazon order
+2026-08-09,797.0,expense,Entertainment,BookMyShow event
+2026-08-10,2381.0,expense,Bills & Utilities,Electricity bill
+2026-08-11,101.0,expense,Transport,Rapido bike
+2026-08-12,999.0,expense,Bills & Utilities,Jio Fiber broadband
+2026-08-12,540.0,expense,Food & Dining,Zomato lunch
+2026-08-12,599.0,expense,Food & Dining,Cafe coffee
+2026-08-13,1620.0,expense,Groceries,Vegetables and fruits
+2026-08-13,462.0,expense,Transport,Petrol
+2026-08-15,399.0,expense,Bills & Utilities,Airtel mobile recharge
+2026-08-16,159.0,expense,Food & Dining,Swiggy dinner
+2026-08-17,914.0,expense,Groceries,BigBasket order
+2026-08-17,540.0,expense,Food & Dining,Zomato lunch
+2026-08-17,617.0,expense,Food & Dining,Swiggy dinner
+2026-08-17,542.0,expense,Transport,Uber ride
+2026-08-18,8000.0,income,Freelance,Freelance project payment
+2026-08-18,638.0,expense,Food & Dining,Biryani house
+2026-08-18,285.0,expense,Transport,Metro card recharge
+2026-08-18,315.0,expense,Transport,Rapido bike
+2026-08-18,435.0,expense,Entertainment,Steam game
+2026-08-20,530.0,expense,Groceries,Vegetables and fruits
+2026-08-20,251.0,expense,Food & Dining,Zomato lunch
+2026-08-22,634.0,expense,Groceries,DMart monthly stock
+2026-08-22,566.0,expense,Transport,Rapido bike
+2026-08-24,598.0,expense,Food & Dining,Cafe coffee
+2026-08-25,208.0,expense,Transport,Ola cab
+2026-08-26,1793.0,expense,Groceries,Vegetables and fruits
+2026-08-26,684.0,expense,Health,Medicines
+2026-08-27,477.0,expense,Food & Dining,Biryani house
+2026-08-27,150.0,expense,Transport,Rapido bike
+2026-08-28,470.0,expense,Food & Dining,Cafe coffee
+2026-08-28,513.0,expense,Transport,Ola cab
+2026-09-01,65000.0,income,Salary,Monthly salary
+2026-09-01,349.0,expense,Food & Dining,Cafe coffee
+2026-09-02,1200.0,expense,Subscriptions,Gym membership
+2026-09-02,1779.0,expense,Groceries,BigBasket order
+2026-09-02,1224.0,expense,Groceries,DMart monthly stock
+2026-09-02,234.0,expense,Food & Dining,Dominos pizza
+2026-09-02,532.0,expense,Food & Dining,Cafe coffee
+2026-09-02,175.0,expense,Food & Dining,Biryani house
+2026-09-03,18000.0,expense,Rent,House rent
+2026-09-03,624.0,expense,Food & Dining,Zomato lunch
+2026-09-03,149.0,expense,Transport,Ola cab
+2026-09-03,509.0,expense,Transport,Rapido bike
+2026-09-03,2702.0,expense,Shopping,Myntra clothes
+2026-09-03,550.0,expense,Entertainment,Bowling night
+2026-09-05,649.0,expense,Subscriptions,Netflix subscription
+2026-09-05,1264.0,expense,Groceries,Blinkit groceries
+2026-09-05,247.0,expense,Food & Dining,Cafe coffee
+2026-09-05,5083.0,expense,Travel,Weekend trip hotel
+2026-09-06,119.0,expense,Subscriptions,Spotify premium
+2026-09-06,358.0,expense,Food & Dining,Dominos pizza
+2026-09-07,789.0,expense,Groceries,Vegetables and fruits
+2026-09-07,645.0,expense,Food & Dining,Swiggy dinner
+2026-09-07,401.0,expense,Transport,Ola cab
+2026-09-08,120.0,expense,Transport,Rapido bike
+2026-09-09,1347.0,expense,Groceries,Blinkit groceries
+2026-09-09,485.0,expense,Transport,Ola cab
+2026-09-10,1978.0,expense,Bills & Utilities,Electricity bill
+2026-09-10,366.0,expense,Food & Dining,Biryani house
+2026-09-10,461.0,expense,Entertainment,Steam game
+2026-09-11,154.0,expense,Transport,Uber ride
+2026-09-12,999.0,expense,Bills & Utilities,Jio Fiber broadband
+2026-09-13,202.0,expense,Transport,Rapido bike
+2026-09-15,399.0,expense,Bills & Utilities,Airtel mobile recharge
+2026-09-16,259.0,expense,Food & Dining,Dominos pizza
+2026-09-17,241.0,expense,Transport,Uber ride
+2026-09-17,162.0,expense,Transport,Ola cab
+2026-09-17,1586.0,expense,Shopping,Myntra clothes
+2026-09-18,14000.0,income,Freelance,Freelance project payment
+2026-09-19,526.0,expense,Food & Dining,Biryani house
+2026-09-19,403.0,expense,Transport,Metro card recharge
+2026-09-20,2806.0,expense,Shopping,Amazon order
+2026-09-21,426.0,expense,Food & Dining,Swiggy dinner
+2026-09-22,517.0,expense,Food & Dining,Dominos pizza
+2026-09-22,387.0,expense,Transport,Petrol
+2026-09-22,767.0,expense,Health,Medicines
+2026-09-26,623.0,expense,Groceries,Blinkit groceries
+2026-09-26,1527.0,expense,Groceries,BigBasket order
+2026-09-26,551.0,expense,Food & Dining,Dominos pizza
+2026-09-27,856.0,expense,Entertainment,Bowling night
+2026-09-28,554.0,expense,Groceries,Vegetables and fruits
+2026-10-01,65000.0,income,Salary,Monthly salary
+2026-10-01,207.0,expense,Food & Dining,Swiggy dinner
+2026-10-02,1200.0,expense,Subscriptions,Gym membership
+2026-10-02,407.0,expense,Groceries,DMart monthly stock
+2026-10-02,944.0,expense,Shopping,Decathlon shoes
+2026-10-02,746.0,expense,Entertainment,PVR movie tickets
+2026-10-03,18000.0,expense,Rent,House rent
+2026-10-05,649.0,expense,Subscriptions,Netflix subscription
+2026-10-05,957.0,expense,Groceries,DMart monthly stock
+2026-10-06,119.0,expense,Subscriptions,Spotify premium
+2026-10-06,2878.0,expense,Shopping,Flipkart order
+2026-10-07,1698.0,expense,Groceries,DMart monthly stock
+2026-10-08,592.0,expense,Food & Dining,Zomato lunch
+2026-10-08,284.0,expense,Transport,Petrol
+2026-10-08,104.0,expense,Transport,Ola cab
+2026-10-09,243.0,expense,Transport,Uber ride
+2026-10-10,2260.0,expense,Bills & Utilities,Electricity bill
+2026-10-10,336.0,expense,Food & Dining,Swiggy dinner
+2026-10-10,6077.0,expense,Travel,Weekend trip hotel
+2026-10-11,108.0,expense,Transport,Uber ride
+2026-10-11,838.0,expense,Health,Medicines
+2026-10-12,999.0,expense,Bills & Utilities,Jio Fiber broadband
+2026-10-12,257.0,expense,Food & Dining,Zomato lunch
+2026-10-12,392.0,expense,Transport,Ola cab
+2026-10-12,489.0,expense,Transport,Rapido bike
+2026-10-12,1784.0,expense,Shopping,Decathlon shoes
+2026-10-13,119.0,expense,Transport,Petrol
+2026-10-13,416.0,expense,Transport,Metro card recharge
+2026-10-14,215.0,expense,Food & Dining,Swiggy dinner
+2026-10-14,162.0,expense,Food & Dining,Zomato lunch
+2026-10-14,271.0,expense,Health,Dental checkup
+2026-10-15,399.0,expense,Bills & Utilities,Airtel mobile recharge
+2026-10-17,1400.0,expense,Groceries,DMart monthly stock
+2026-10-17,418.0,expense,Entertainment,Steam game
+2026-10-17,851.0,expense,Entertainment,BookMyShow event
+2026-10-18,9000.0,income,Freelance,Freelance project payment
+2026-10-18,168.0,expense,Food & Dining,Cafe coffee
+2026-10-19,432.0,expense,Food & Dining,Zomato lunch
+2026-10-19,494.0,expense,Entertainment,Bowling night
+2026-10-20,831.0,expense,Groceries,DMart monthly stock
+2026-10-20,533.0,expense,Food & Dining,Zomato lunch
+2026-10-21,1267.0,expense,Groceries,DMart monthly stock
+2026-10-22,202.0,expense,Food & Dining,Cafe coffee
+2026-10-23,368.0,expense,Food & Dining,Biryani house
+2026-10-23,612.0,expense,Food & Dining,Zomato lunch
+2026-10-24,376.0,expense,Food & Dining,Biryani house
+2026-10-24,623.0,expense,Food & Dining,Cafe coffee
+2026-10-25,667.0,expense,Groceries,DMart monthly stock
+2026-10-25,436.0,expense,Food & Dining,Dominos pizza
+2026-10-26,565.0,expense,Food & Dining,Zomato lunch
+2026-10-26,626.0,expense,Food & Dining,Dominos pizza
+2026-10-28,504.0,expense,Groceries,BigBasket order
+2026-10-28,151.0,expense,Transport,Metro card recharge
+2026-11-01,65000.0,income,Salary,Monthly salary
+2026-11-01,173.0,expense,Food & Dining,Zomato lunch
+2026-11-02,1200.0,expense,Subscriptions,Gym membership
+2026-11-03,18000.0,expense,Rent,House rent
+2026-11-05,649.0,expense,Subscriptions,Netflix subscription
+2026-11-05,485.0,expense,Food & Dining,Swiggy dinner
+2026-11-05,316.0,expense,Transport,Petrol
+2026-11-06,119.0,expense,Subscriptions,Spotify premium
+2026-11-06,561.0,expense,Food & Dining,Biryani house
+2026-11-07,1261.0,expense,Groceries,Vegetables and fruits
+2026-11-07,517.0,expense,Food & Dining,Dominos pizza
+2026-11-07,730.0,expense,Entertainment,Steam game
+2026-11-08,619.0,expense,Food & Dining,Swiggy dinner
+2026-11-09,333.0,expense,Transport,Metro card recharge
+2026-11-09,530.0,expense,Transport,Uber ride
+2026-11-09,423.0,expense,Transport,Metro card recharge
+2026-11-10,1834.0,expense,Bills & Utilities,Electricity bill
+2026-11-10,987.0,expense,Groceries,Blinkit groceries
+2026-11-10,599.0,expense,Health,Medicines
+2026-11-11,197.0,expense,Food & Dining,Zomato lunch
+2026-11-11,533.0,expense,Transport,Rapido bike
+2026-11-12,999.0,expense,Bills & Utilities,Jio Fiber broadband
+2026-11-13,1522.0,expense,Groceries,BigBasket order
+2026-11-14,1587.0,expense,Groceries,DMart monthly stock
+2026-11-14,2169.0,expense,Shopping,Flipkart order
+2026-11-15,399.0,expense,Bills & Utilities,Airtel mobile recharge
+2026-11-15,1304.0,expense,Groceries,Vegetables and fruits
+2026-11-15,362.0,expense,Food & Dining,Biryani house
+2026-11-15,175.0,expense,Food & Dining,Biryani house
+2026-11-15,218.0,expense,Food & Dining,Dominos pizza
+2026-11-16,462.0,expense,Food & Dining,Swiggy dinner
+2026-11-16,354.0,expense,Food & Dining,Zomato lunch
+2026-11-16,206.0,expense,Health,Medicines
+2026-11-17,392.0,expense,Food & Dining,Zomato lunch
+2026-11-17,489.0,expense,Food & Dining,Biryani house
+2026-11-18,14000.0,income,Freelance,Freelance project payment
+2026-11-18,162.0,expense,Transport,Ola cab
+2026-11-18,2408.0,expense,Shopping,Decathlon shoes
+2026-11-22,756.0,expense,Groceries,DMart monthly stock
+2026-11-22,193.0,expense,Food & Dining,Cafe coffee
+2026-11-22,308.0,expense,Food & Dining,Zomato lunch
+2026-11-22,421.0,expense,Food & Dining,Biryani house
+2026-11-23,1005.0,expense,Groceries,Blinkit groceries
+2026-11-23,372.0,expense,Transport,Ola cab
+2026-11-23,236.0,expense,Transport,Ola cab
+2026-11-24,566.0,expense,Transport,Petrol
+2026-11-25,590.0,expense,Food & Dining,Swiggy dinner
+2026-11-25,367.0,expense,Food & Dining,Zomato lunch
+2026-11-25,576.0,expense,Transport,Ola cab
+2026-11-25,898.0,expense,Entertainment,PVR movie tickets
+2026-11-26,251.0,expense,Food & Dining,Zomato lunch
+2026-11-27,596.0,expense,Transport,Petrol
+2026-11-27,536.0,expense,Transport,Ola cab
+2026-12-01,65000.0,income,Salary,Monthly salary
+2026-12-01,625.0,expense,Food & Dining,Cafe coffee
+2026-12-01,510.0,expense,Transport,Petrol
+2026-12-01,806.0,expense,Entertainment,Bowling night
+2026-12-01,12999.0,expense,Shopping,Amazon - noise cancelling headphones
+2026-12-02,1200.0,expense,Subscriptions,Gym membership
+2026-12-02,283.0,expense,Food & Dining,Dominos pizza
+2026-12-02,637.0,expense,Food & Dining,Cafe coffee

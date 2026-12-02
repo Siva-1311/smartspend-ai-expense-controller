@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartSpend - AI Expense Controller</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">₹</span>
+    <div><h1>SmartSpend</h1><p>AI expense controller &amp; savings coach</p></div>
+  </div>
+  <div class="controls">
+    <label class="month"><span class="sr">Month</span><input type="month" id="monthPicker"></label>
+    <button class="btn" id="btnDemo" type="button">Load demo data</button>
+    <label class="btn">Import CSV<input type="file" id="csvFile" accept=".csv,text/csv" hidden></label>
+    <a class="btn" href="/api/export">Export CSV</a>
+    <button class="btn danger" id="btnClear" type="button">Clear all</button>
+  </div>
+</header>
+
+<main>
+  <div id="empty" class="banner" hidden>
+    No data yet. Add your first transaction below, import a CSV, or click <strong>Load demo data</strong> to explore.
+  </div>
+
+  <section class="kpis" id="kpis" aria-label="Key figures"></section>
+
+  <section class="grid two">
+    <article class="card"><h2>Where your money goes</h2><div class="chart"><canvas id="chCategory"></canvas></div></article>
+    <article class="card"><h2>Income vs spending (6 months)</h2><div class="chart"><canvas id="chTrend"></canvas></div></article>
+  </section>
+
+  <section class="grid two">
+    <article class="card"><h2>Daily spending</h2><div class="chart short"><canvas id="chDaily"></canvas></div></article>
+    <article class="card">
+      <h2>Budgets</h2>
+      <div id="budgets"></div>
+      <form id="budgetForm" class="inline">
+        <select id="budgetCat" aria-label="Budget category"></select>
+        <input id="budgetLimit" type="number" min="0" step="100" placeholder="Monthly limit (0 = remove)" required>
+        <button class="btn primary" type="submit">Set</button>
+      </form>
+    </article>
+  </section>
+
+  <section class="grid two">
+    <article class="card">
+      <h2>AI suggestions <span class="chip" id="potential"></span></h2>
+      <ul class="list" id="suggestions"></ul>
+    </article>
+    <article class="card">
+      <h2>Unusual charges</h2>
+      <ul class="list" id="anomalies"></ul>
+      <h2 class="sub">Recurring payments</h2>
+      <ul class="list" id="recurring"></ul>
+    </article>
+  </section>
+
+  <section class="grid two">
+    <article class="card">
+      <h2>Savings plan (50 / 30 / 20)</h2>
+      <div id="plan"></div>
+      <h2 class="sub">What if you cut back?</h2>
+      <ul class="list compact" id="scenarios"></ul>
+    </article>
+    <article class="card">
+      <h2>Savings goals</h2>
+      <div id="goals"></div>
+      <form id="goalForm" class="inline wrap">
+        <input id="goalName" placeholder="Goal name" maxlength="80" required>
+        <input id="goalTarget" type="number" min="1" step="100" placeholder="Target amount" required>
+        <input id="goalDeadline" type="date" aria-label="Deadline">
+        <button class="btn primary" type="submit">Add goal</button>
+      </form>
+    </article>
+  </section>
+
+  <section class="grid two">
+    <article class="card">
+      <h2>Add transaction</h2>
+      <form id="txnForm" class="stack">
+        <div class="row">
+          <label>Type
+            <select id="txType"><option value="expense">Expense</option><option value="income">Income</option></select>
+          </label>
+          <label>Date <input id="txDate" type="date" required></label>
+          <label>Amount <input id="txAmount" type="number" min="0.01" step="0.01" required></label>
+        </div>
+        <label>Description <input id="txDesc" maxlength="200" placeholder="e.g. Swiggy dinner" autocomplete="off"></label>
+        <label>Category <select id="txCat"></select></label>
+        <p class="hint" id="catHint">Leave on “Auto-detect” and the AI will pick a category.</p>
+        <button class="btn primary" type="submit">Save transaction</button>
+      </form>
+    </article>
+    <article class="card">
+      <h2>Ask the AI coach</h2>
+      <div id="chatLog" class="chat" aria-live="polite"></div>
+      <form id="chatForm" class="inline">
+        <input id="chatInput" maxlength="500" placeholder="e.g. How can I save more this month?" required>
+        <button class="btn primary" type="submit">Ask</button>
+      </form>
+    </article>
+  </section>
+
+  <section class="card">
+    <h2>Transactions this month</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Date</th><th>Description</th><th>Category</th><th class="num">Amount</th><th></th></tr></thead>
+        <tbody id="txnBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="foot">Estimates and suggestions are automated and for guidance only — not professional financial advice.</p>
+</main>
+
+<div id="toast" class="toast" role="status" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

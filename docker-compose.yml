@@ -1,0 +1,14 @@
+services:
+  smartspend:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - CURRENCY_SYMBOL=₹
+      # - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    volumes:
+      - smartspend-data:/data
+    restart: unless-stopped
+
+volumes:
+  smartspend-data:
